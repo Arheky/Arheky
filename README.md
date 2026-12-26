@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgOWg0djEySDRWOVptMi02YTIuMyAyLjMgMCAxIDEgMCA0LjZBMi4zIDIuMyAwIDAgMSA2IDNabTQgNmgzLjh2MS43Yy42LTEgMi0yIDMuOS0yIDMuNiAwIDQuMyAyLjMgNC4zIDUuNFYyMWgtNHYtNi4xYzAtMS41IDAtMy4zLTItMy4zcy0yLjMgMS42LTIuMyAzLjJWMjFoLTRWOVoiLz48L3N2Zz4=)](https://www.linkedin.com/in/oguzhantekcan/)
 [![Google Play](https://img.shields.io/badge/Google%20Play-My%20apps-01875F?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5153506243083280721)
-[![GitHub](https://img.shields.io/badge/Featured-Game%20Studio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arheky/claude-code-game-studio)
+[![GitHub](https://img.shields.io/badge/Featured-Game%20Studio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arheky/claude-code-game-studio-office)
 
 </div>
 
@@ -16,15 +16,15 @@ I build interfaces and mobile apps with **React** and **React Native**, and late
 
 ## 🚀 Featured project
 
-<a href="https://github.com/Arheky/claude-code-game-studio">
-  <img src="https://raw.githubusercontent.com/Arheky/claude-code-game-studio/main/docs/images/demo.gif" alt="Claude Code Game Studio: the 3D office" width="100%">
+<a href="https://github.com/Arheky/claude-code-game-studio-office">
+  <img src="https://raw.githubusercontent.com/Arheky/claude-code-game-studio-office/main/docs/images/demo.gif" alt="Claude Code Game Studio Office: the 3D office" width="100%">
 </a>
 
-### [🏢 Claude Code Game Studio](https://github.com/Arheky/claude-code-game-studio)
+### [🏢 Claude Code Game Studio Office](https://github.com/Arheky/claude-code-game-studio-office)
 
-An AI game team you can watch working in a 3D office.
+An AI game team you can watch working in a 3D office, with a project board and a live task list.
 
-| 🤖 21 specialist agents | 🕹️ 11 studio commands | 🖥️ Real embedded terminals | 🌍 English & Turkish |
+| 🤖 21 specialist agents | 🕹️ 13 studio commands | 🖥️ Real embedded terminals | 🌍 English & Turkish |
 |:---:|:---:|:---:|:---:|
 
 ## 🧰 Toolbox
