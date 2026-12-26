@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Oguzhan Tekcan, Junior Front-End Developer, learning React and React Native" width="100%">
+<img src="assets/banner.svg" alt="Oguzhan Tekcan, AI Game and App Developer, 10 releases on Google Play" width="100%">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 ## 👋 About
 
-I am a junior developer learning **React** and **React Native**, and I ship what I learn. Lately I have been making games and apps with **AI agents**. I like things that feel good to use, not only things that work.
+I make games and apps with **AI**, mostly with **Claude Code**. With a friend I have published 10 of them on Google Play. I like things that feel good to use, not only things that work.
 
 ## 🚀 Featured project
 
