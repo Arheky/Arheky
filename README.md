@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Oguzhan Tekcan, Front-End and React Native Developer, building games with AI agents" width="100%">
+<img src="assets/banner.svg" alt="Oguzhan Tekcan, Junior Front-End Developer, learning React and React Native" width="100%">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 ## 👋 About
 
-I build interfaces and mobile apps with **React** and **React Native**, and lately I have been making games with a team of **AI agents**. I like things that feel good to use, not only things that work.
+I am a junior developer learning **React** and **React Native**, and I ship what I learn. Lately I have been making games and apps with **AI agents**. I like things that feel good to use, not only things that work.
 
 ## 🚀 Featured project
 
